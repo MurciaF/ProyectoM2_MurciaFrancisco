@@ -1,0 +1,583 @@
+2026-12-04 22:12:52,983 - INFO -  Pipeline ETL FleetLogix iniciado
+2026-12-04 22:12:52,984 - INFO -  Iniciando ETL - Batch ID: 1796433172
+2026-12-04 22:12:53,021 - INFO - Conectado a PostgreSQL
+2026-12-04 22:12:53,028 - WARNING - Proxy configuration: using environment variable proxy settings
+2026-12-04 22:12:53,028 - INFO - Starting Snowflake login process
+2026-12-04 22:12:53,029 - INFO - Making Snowflake login request login_url=https://SYNNASW-CC34887.snowflakecomputing.com/session/v1/login-request
+2026-12-04 22:12:53,029 - INFO - outbound HTTP call method=POST path=/session/v1/login-request attempt=1
+2026-12-04 22:12:53,030 - INFO - outbound HTTP call method=PUT host=169.254.169.254 path=/latest/api/token
+2026-12-04 22:12:54,785 - INFO - Snowflake login completed successfully session_id=427701433618598 session_validity_secs=3599 master_validity_secs=14399 session_params_count=52 server_version=10.43.102
+2026-12-04 22:12:54,804 - INFO - Conectado a Snowflake
+2026-12-04 22:12:54,804 - INFO -  Iniciando extracción de datos...
+2026-12-04 22:12:55,099 - INFO -  Extraídos 76 registros
+2026-12-04 22:12:55,099 - INFO -  Iniciando transformación de datos...
+2026-12-04 22:12:55,108 - INFO -  Transformados 76 registros
+2026-12-04 22:12:55,108 - INFO -  Cargando dimensiones...
+2026-12-04 22:12:55,111 - INFO - Executing sync query request_id=8479d151-0287-485b-a83a-d956e2568886
+2026-12-04 22:12:55,111 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:55,876 - INFO - Executing sync query request_id=3ab34755-4fb3-4119-9ae0-01dce45e2219
+2026-12-04 22:12:55,877 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:56,510 - INFO - Executing sync query request_id=33a274c8-b4ae-47a9-b5b9-0baf039e45e9
+2026-12-04 22:12:56,511 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:56,776 - INFO - Executing sync query request_id=0df44b05-ae90-4935-9321-08fb1d2182e1
+2026-12-04 22:12:56,776 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:57,988 - INFO -  dim_time: 1440 horarios insertados
+2026-12-04 22:12:57,994 - INFO - Executing sync query request_id=21ed843f-5096-4a62-af5f-9fc31b9db9b9
+2026-12-04 22:12:57,995 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:58,143 - INFO - Executing sync query request_id=da17cb6c-6d33-487e-b293-ef1851224d72
+2026-12-04 22:12:58,143 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:58,573 - INFO - Executing sync query request_id=e2ef672e-c0ac-4c52-8211-d2255fa7d054
+2026-12-04 22:12:58,573 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:59,189 - INFO - Executing sync query request_id=12abf94d-972b-4760-8f0b-68bd70c39229
+2026-12-04 22:12:59,190 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:12:59,874 - INFO - Executing sync query request_id=1df3153c-da47-4e4f-a337-1a9421177727
+2026-12-04 22:12:59,874 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:00,540 - INFO - Executing sync query request_id=c46300d2-c74c-4d1d-ba58-b9165a53888d
+2026-12-04 22:13:00,540 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:01,185 - INFO - Executing sync query request_id=13184729-4fe6-4a98-9730-1be527bc0124
+2026-12-04 22:13:01,186 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:01,856 - INFO - Executing sync query request_id=c983930c-5049-4f63-a094-63518828356e
+2026-12-04 22:13:01,856 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:02,513 - INFO - Executing sync query request_id=210e40fc-a776-4c94-9298-76ec8bba745f
+2026-12-04 22:13:02,513 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:03,146 - INFO - Executing sync query request_id=127fc67c-1e57-4a78-9de2-451a1689465c
+2026-12-04 22:13:03,147 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:03,788 - INFO - Executing sync query request_id=96287f40-4792-4978-8d7e-58860d1498b5
+2026-12-04 22:13:03,788 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:04,448 - INFO - Executing sync query request_id=2b6abb51-0c70-4f10-913d-6e41504c5227
+2026-12-04 22:13:04,448 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:05,166 - INFO - Executing sync query request_id=ac66e396-8701-4fc8-bc06-46d1152b106c
+2026-12-04 22:13:05,167 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:05,891 - INFO - Executing sync query request_id=bf4fb9fb-e176-439c-9bdd-7aaeb64d50e0
+2026-12-04 22:13:05,891 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:06,549 - INFO - Executing sync query request_id=7871717d-9af3-44dd-a7dc-f4a9074733eb
+2026-12-04 22:13:06,550 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:07,246 - INFO - Executing sync query request_id=1c0f2f46-fa72-42f7-8d1d-419a21fcf158
+2026-12-04 22:13:07,247 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:08,025 - INFO - Executing sync query request_id=b6e33626-3ca6-4ebd-a3e0-f5cb86ee2aba
+2026-12-04 22:13:08,026 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:08,699 - INFO - Executing sync query request_id=50ca1d47-b0f8-48ac-9f2c-d4591a433442
+2026-12-04 22:13:08,699 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:09,340 - INFO - Executing sync query request_id=1cd6a725-bec3-4f1f-9115-37cf2ea305eb
+2026-12-04 22:13:09,340 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:10,002 - INFO - Executing sync query request_id=32f0d06c-34d0-4cab-8af3-a0b4e973e23a
+2026-12-04 22:13:10,002 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:10,669 - INFO - Executing sync query request_id=fdd2cc52-dd11-4782-978e-052d9b7cb65b
+2026-12-04 22:13:10,669 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:11,350 - INFO - Executing sync query request_id=a184ea40-90a9-4a47-b6c5-f2d2b6494720
+2026-12-04 22:13:11,350 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:12,105 - INFO - Executing sync query request_id=568f3e0e-396b-4806-8b65-bba2dc18fc52
+2026-12-04 22:13:12,106 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:12,800 - INFO - Executing sync query request_id=9a5fae36-c746-4a7e-9b21-93ccd76ac1d2
+2026-12-04 22:13:12,801 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:13,522 - INFO - Executing sync query request_id=9829cf79-02a4-4105-9a93-508aa16df44f
+2026-12-04 22:13:13,522 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:14,153 - INFO - Executing sync query request_id=2c298f0e-4d4a-461d-a291-d1139b836edd
+2026-12-04 22:13:14,153 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:14,765 - INFO - Executing sync query request_id=53511f23-1a47-40f9-888a-90b7654f1131
+2026-12-04 22:13:14,765 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:15,436 - INFO - Executing sync query request_id=02dcd165-c037-43e5-88b2-5a1eda150513
+2026-12-04 22:13:15,437 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:16,120 - INFO - Executing sync query request_id=1b290b8b-8c1b-4c95-8347-2350bc5bfba0
+2026-12-04 22:13:16,120 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:16,780 - INFO - Executing sync query request_id=fac33b44-c17c-4455-a1ae-30b6c2e92164
+2026-12-04 22:13:16,780 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:17,417 - INFO - Executing sync query request_id=84feed26-8cc7-4bb3-9acf-bf0d489d249d
+2026-12-04 22:13:17,417 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:18,079 - INFO - Executing sync query request_id=018874b7-5e6f-4e1e-a270-8803981e51bf
+2026-12-04 22:13:18,079 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:19,185 - INFO - Executing sync query request_id=6b77372a-a09d-4fb5-8e0b-dd6b02623d8b
+2026-12-04 22:13:19,185 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:19,888 - INFO - Executing sync query request_id=752f624c-735b-4fa4-a47d-17db1d875d6d
+2026-12-04 22:13:19,888 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:20,542 - INFO - Executing sync query request_id=a8bbb02b-9349-497e-806d-9d46d058056f
+2026-12-04 22:13:20,543 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:21,191 - INFO - Executing sync query request_id=6ea4d6b9-1595-4b23-ade4-c32655633d17
+2026-12-04 22:13:21,191 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:21,867 - INFO - Executing sync query request_id=18073a5d-f3cb-452e-8368-24c6a8569edb
+2026-12-04 22:13:21,868 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:22,603 - INFO - Executing sync query request_id=7209d5b8-e715-41e1-bf40-1559ff4b84a6
+2026-12-04 22:13:22,604 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:23,274 - INFO - Executing sync query request_id=77a6ed22-2b8a-428c-8fb8-3ceb8a5b6858
+2026-12-04 22:13:23,274 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:23,889 - INFO - Executing sync query request_id=ed3ed95e-7882-4d6b-b0dd-1b02bdfcd0cc
+2026-12-04 22:13:23,890 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:24,621 - INFO - Executing sync query request_id=fd05e2e8-da7e-4911-809c-fc870646cc1e
+2026-12-04 22:13:24,622 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:25,293 - INFO - Executing sync query request_id=571b3831-f3af-417b-81ab-5a1679ebd586
+2026-12-04 22:13:25,293 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:25,992 - INFO - Executing sync query request_id=790ef14d-1ac3-465d-8923-a8e35aa2322b
+2026-12-04 22:13:25,992 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:26,611 - INFO - Executing sync query request_id=78105a58-cd7a-4c91-b2eb-0f818788fedd
+2026-12-04 22:13:26,612 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:27,285 - INFO - Executing sync query request_id=ff39da44-d233-44bc-8f83-9844c64326f8
+2026-12-04 22:13:27,285 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:28,138 - INFO - Executing sync query request_id=9782ef47-57a1-4482-b201-fc0c49f92634
+2026-12-04 22:13:28,138 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:28,813 - INFO - Executing sync query request_id=d209ca54-4d85-4932-a8ee-0a918681ff4d
+2026-12-04 22:13:28,813 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:29,495 - INFO - Executing sync query request_id=fb3f36ce-2e7e-431a-8003-0e99dc86409f
+2026-12-04 22:13:29,495 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:30,269 - INFO - Executing sync query request_id=71cbf5a7-14c1-436d-8b90-f434d3199674
+2026-12-04 22:13:30,269 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:30,974 - INFO - Executing sync query request_id=650ae856-92fb-44ed-923e-3141ec00f781
+2026-12-04 22:13:30,974 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:31,732 - INFO - Executing sync query request_id=ee29297a-db96-4089-a066-d9d9b8ff5367
+2026-12-04 22:13:31,732 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:32,429 - INFO - Executing sync query request_id=b5055485-37ed-4f9a-a245-e6f88782d820
+2026-12-04 22:13:32,430 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:33,163 - INFO - Executing sync query request_id=a5aab5e9-d500-4ad1-a863-e5c8d300ae48
+2026-12-04 22:13:33,164 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:33,892 - INFO - Executing sync query request_id=763da455-512d-4fe4-a271-8a68e9ed393f
+2026-12-04 22:13:33,892 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:34,538 - INFO - Executing sync query request_id=04064220-ef6a-48a9-ae1d-94b064a3fccd
+2026-12-04 22:13:34,538 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:35,236 - INFO - Executing sync query request_id=1c88acb8-03a2-46cd-980b-149d902e1f0b
+2026-12-04 22:13:35,236 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:35,914 - INFO - Executing sync query request_id=8218771c-6bdd-458c-9995-5bc759d88087
+2026-12-04 22:13:35,915 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:36,567 - INFO - Executing sync query request_id=c13d7e9d-34c3-44fc-92e4-e7c86b1dd5b4
+2026-12-04 22:13:36,568 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:37,191 - INFO - Executing sync query request_id=aff1b0e7-11aa-4d78-b33b-2bb816cab060
+2026-12-04 22:13:37,191 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:37,817 - INFO - Executing sync query request_id=5e3dfddb-5cda-44c0-bcaa-b4153bb53668
+2026-12-04 22:13:37,817 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:38,440 - INFO - Executing sync query request_id=b151c825-d099-4858-b3f9-19e995e9a85c
+2026-12-04 22:13:38,441 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:39,062 - INFO - Executing sync query request_id=349428ea-bfb0-4d38-82c2-95dbf375fcc7
+2026-12-04 22:13:39,063 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:39,977 - INFO - Executing sync query request_id=a6a48cfb-b586-4fc2-b009-da582118a986
+2026-12-04 22:13:39,977 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:40,703 - INFO - Executing sync query request_id=bc4970ca-79c2-45d9-b4bf-208df5565b47
+2026-12-04 22:13:40,703 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:41,477 - INFO - Executing sync query request_id=46efd51f-bcb3-41a0-8f70-d92355055c35
+2026-12-04 22:13:41,477 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:42,157 - INFO - Executing sync query request_id=52727a7c-d260-4ff1-99fa-0c38855b8a7a
+2026-12-04 22:13:42,158 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:42,789 - INFO - Executing sync query request_id=b8030b39-e0e5-4c7a-9d59-b5c9a116863d
+2026-12-04 22:13:42,789 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:43,442 - INFO - Executing sync query request_id=a0f41957-6301-4a68-8022-fd567902274a
+2026-12-04 22:13:43,442 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:44,106 - INFO - Executing sync query request_id=e99c6eee-90a5-4854-abf6-de5eba2a69fe
+2026-12-04 22:13:44,107 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:44,754 - INFO - Executing sync query request_id=a69af8b3-7030-4aa6-be7e-e9ced1f971dd
+2026-12-04 22:13:44,754 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:45,417 - INFO - Executing sync query request_id=c5fa98f2-e731-48f1-a553-29681db5f28d
+2026-12-04 22:13:45,417 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:46,110 - INFO - Executing sync query request_id=066afdeb-1404-4689-84f1-d57122495c83
+2026-12-04 22:13:46,110 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:46,814 - INFO - Executing sync query request_id=481e6f77-1db2-4775-904c-6ecd52d4edd4
+2026-12-04 22:13:46,815 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:47,513 - INFO - Executing sync query request_id=3703be64-21dd-4b12-8acb-b648c775d21a
+2026-12-04 22:13:47,513 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:48,154 - INFO - Executing sync query request_id=4bc46fc2-5962-4522-b828-116b1a144d25
+2026-12-04 22:13:48,154 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:48,811 - INFO - Executing sync query request_id=cc648e84-8477-4523-9cf1-01c9a495bc24
+2026-12-04 22:13:48,811 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:49,448 - INFO - Executing sync query request_id=65b29a7f-18c6-4c80-8b20-f0ffe65ebdda
+2026-12-04 22:13:49,448 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:50,152 - INFO - Executing sync query request_id=9bbda2ec-ffc7-41eb-9f08-7e910d3b987b
+2026-12-04 22:13:50,152 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:50,275 - INFO - Executing sync query request_id=7709b68c-3c08-4dea-b3de-5055802956ab
+2026-12-04 22:13:50,275 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:50,408 - INFO - Executing sync query request_id=d6524d32-664a-4de3-b7f1-ae803a27bad7
+2026-12-04 22:13:50,409 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:50,802 - INFO - Executing sync query request_id=2ba0bc4f-e3ec-41c5-aa9c-534f316df4ca
+2026-12-04 22:13:50,803 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:50,956 - INFO - Executing sync query request_id=49ab5e66-8591-4515-9f99-4126c97409ab
+2026-12-04 22:13:50,956 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:51,287 - INFO - Executing sync query request_id=3106868c-c3bd-4fe1-96e1-98f54a5234e6
+2026-12-04 22:13:51,287 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:51,489 - INFO - Executing sync query request_id=2dc84a0b-641b-43f1-b89a-f6c802875b1e
+2026-12-04 22:13:51,489 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:51,828 - INFO - Executing sync query request_id=44115240-cef9-4737-9dc0-c4a9f4e9ab46
+2026-12-04 22:13:51,828 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:52,009 - INFO - Executing sync query request_id=3fdfe15f-dc2b-458d-9600-2373046b52e4
+2026-12-04 22:13:52,009 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:52,348 - INFO - Executing sync query request_id=f9f6cfeb-5155-4f46-a95d-ed5493e2ceaf
+2026-12-04 22:13:52,348 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:52,551 - INFO - Executing sync query request_id=99b3e761-07de-4e41-8d94-821991417e1b
+2026-12-04 22:13:52,551 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:52,892 - INFO - Executing sync query request_id=56e7800f-e720-4afc-9d73-1cf88b5db6a1
+2026-12-04 22:13:52,893 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:53,075 - INFO - Executing sync query request_id=2b1234e2-ae2c-4298-b66a-61d020ee43a0
+2026-12-04 22:13:53,076 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:53,412 - INFO - Executing sync query request_id=d4603cc9-31be-4d9b-85bd-df9ed44f0964
+2026-12-04 22:13:53,413 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:53,566 - INFO - Executing sync query request_id=454fb6bb-93ab-4f7b-8f9d-4e225015df9c
+2026-12-04 22:13:53,566 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:53,903 - INFO - Executing sync query request_id=402a50b0-32c0-47de-8e6a-b9dd75f2beca
+2026-12-04 22:13:53,904 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:54,045 - INFO - Executing sync query request_id=f9ab9dee-85a9-4bb3-9545-97d1b4dccc6e
+2026-12-04 22:13:54,045 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:54,421 - INFO - Executing sync query request_id=6b355733-f2f7-4807-a0ff-2700a4285686
+2026-12-04 22:13:54,422 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:54,592 - INFO - Executing sync query request_id=1e845e0c-71cd-415f-ad67-3c0ccdc6f85a
+2026-12-04 22:13:54,592 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:54,989 - INFO - Executing sync query request_id=89bf402f-4ede-4224-94e1-c2b35ab5d353
+2026-12-04 22:13:54,990 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:55,176 - INFO - Executing sync query request_id=9229707c-aa17-49a6-b70d-1eb175a418c0
+2026-12-04 22:13:55,176 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:55,495 - INFO - Executing sync query request_id=06d4c39d-7e6f-4689-8d07-dcf61a9cc6c4
+2026-12-04 22:13:55,495 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:55,686 - INFO - Executing sync query request_id=7ff45456-7c8a-432b-9704-7c9353786d6c
+2026-12-04 22:13:55,686 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:56,075 - INFO - Executing sync query request_id=8e83323d-e30e-44c3-a597-04fbfd95af06
+2026-12-04 22:13:56,075 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:56,245 - INFO - Executing sync query request_id=3b7dfc3a-2fff-4bd9-84e4-9c1a0ccc3656
+2026-12-04 22:13:56,245 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:56,577 - INFO - Executing sync query request_id=7b98a413-7b87-4acb-b2b2-9245d8a0fd53
+2026-12-04 22:13:56,577 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:56,745 - INFO - Executing sync query request_id=09abd3d0-e686-4207-b642-984747cb618c
+2026-12-04 22:13:56,745 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:57,087 - INFO - Executing sync query request_id=29a51bf0-01b8-4b4e-bcc5-ac3ed419791d
+2026-12-04 22:13:57,088 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:57,250 - INFO - Executing sync query request_id=ca967f87-95f3-4d56-a337-aa825858e160
+2026-12-04 22:13:57,250 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:57,629 - INFO - Executing sync query request_id=ffe16b80-088e-4f74-8cb5-ad9c48087b85
+2026-12-04 22:13:57,629 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:57,826 - INFO - Executing sync query request_id=94f0c510-9912-44d6-88f8-be07136b6ea5
+2026-12-04 22:13:57,826 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:58,229 - INFO - Executing sync query request_id=8d1eaaa8-9d51-4dd7-95d1-550e209d04f7
+2026-12-04 22:13:58,229 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:58,424 - INFO - Executing sync query request_id=f9aa032b-1249-4ed2-92f0-790f594c96e9
+2026-12-04 22:13:58,424 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:58,844 - INFO - Executing sync query request_id=7eb2592d-9b40-4b92-bbe2-046c8c0b4f48
+2026-12-04 22:13:58,844 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:59,034 - INFO - Executing sync query request_id=1ad41b41-6a14-47c3-9808-ef0af62f3814
+2026-12-04 22:13:59,035 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:59,428 - INFO - Executing sync query request_id=91f6f8e6-8609-4fc9-b0ba-fe0cec858b2c
+2026-12-04 22:13:59,429 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:13:59,591 - INFO - Executing sync query request_id=0d9d79bb-1472-4497-a1d7-7d2f33b6eaba
+2026-12-04 22:13:59,591 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:00,018 - INFO - Executing sync query request_id=9a29167e-bddd-41bf-8fea-53d9320e8057
+2026-12-04 22:14:00,018 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:00,201 - INFO - Executing sync query request_id=45264081-c798-4cf3-b123-460901411dac
+2026-12-04 22:14:00,201 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:00,534 - INFO - Executing sync query request_id=8f508d5a-723e-47a7-bc20-12bf7a4831a3
+2026-12-04 22:14:00,534 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:00,692 - INFO - Executing sync query request_id=1639752e-e742-4ec1-bf72-5aa1804b4c68
+2026-12-04 22:14:00,693 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:01,046 - INFO - Executing sync query request_id=25141039-2c7e-4576-b944-7ea32c1c08c0
+2026-12-04 22:14:01,046 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:01,250 - INFO - Executing sync query request_id=14809c42-9724-4f87-aeb4-3b0a804c7032
+2026-12-04 22:14:01,250 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:01,725 - INFO - Executing sync query request_id=a6f24c5d-9de1-44f5-a77a-7feef5bde42c
+2026-12-04 22:14:01,726 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:02,389 - INFO - Executing sync query request_id=392923c3-3cba-4c42-b8ea-8cf5e916f200
+2026-12-04 22:14:02,389 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:02,731 - INFO - Executing sync query request_id=b519fd6d-b6c4-474a-b1da-c87a97abdd8d
+2026-12-04 22:14:02,731 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:02,943 - INFO - Executing sync query request_id=93f551bf-489b-4318-bf7d-c3d327a3a487
+2026-12-04 22:14:02,943 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:03,261 - INFO - Executing sync query request_id=b4b9d4e6-f68e-4a23-aa80-b9d3e66e3845
+2026-12-04 22:14:03,262 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:03,477 - INFO - Executing sync query request_id=34572e2d-bdaa-4f19-9992-d60be3e94c3b
+2026-12-04 22:14:03,477 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:03,885 - INFO - Executing sync query request_id=232afe6d-63de-46a5-a336-59e0fa8020aa
+2026-12-04 22:14:03,885 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:04,086 - INFO - Executing sync query request_id=fc76f5e2-a36e-4606-a0f8-e7c249c5f2ba
+2026-12-04 22:14:04,086 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:04,464 - INFO - Executing sync query request_id=bb3d7f0e-bad6-46ce-8f33-a4444f20766d
+2026-12-04 22:14:04,464 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:04,667 - INFO - Executing sync query request_id=192f0338-07c1-4856-9d8d-af8bf00ea407
+2026-12-04 22:14:04,667 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:05,022 - INFO - Executing sync query request_id=46712ff2-02b4-4f55-be70-24d7738a0eb8
+2026-12-04 22:14:05,023 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:05,200 - INFO - Executing sync query request_id=01fb3fa6-1ffa-4501-ac1b-7ac8b30d7d12
+2026-12-04 22:14:05,200 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:05,536 - INFO - Executing sync query request_id=f33d5f10-1a1b-46f9-973a-ea5b9f6cc13b
+2026-12-04 22:14:05,536 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:05,694 - INFO - Executing sync query request_id=6cf29e3e-4840-4cfa-93fd-61b34d5f80d0
+2026-12-04 22:14:05,694 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:06,025 - INFO - Executing sync query request_id=5a3a95c4-4759-45d8-8c81-92ef6e8bde2f
+2026-12-04 22:14:06,025 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:06,232 - INFO - Executing sync query request_id=94869e4e-079a-4e27-90e1-8b629f0ec417
+2026-12-04 22:14:06,232 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:06,552 - INFO - Executing sync query request_id=a70696ed-221b-408f-84a9-737d51e9e476
+2026-12-04 22:14:06,552 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:06,746 - INFO - Executing sync query request_id=61e531f2-63d8-45a6-8954-7a7b31ac9d60
+2026-12-04 22:14:06,747 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:07,129 - INFO - Executing sync query request_id=50541feb-54b0-4007-bfeb-128af8a87c70
+2026-12-04 22:14:07,129 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:07,333 - INFO - Executing sync query request_id=f9294d90-ea8d-4c63-ba56-21b5a847bfce
+2026-12-04 22:14:07,334 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:07,759 - INFO - Executing sync query request_id=6dc1e949-dd3e-46f1-9d8a-980b2c0b6380
+2026-12-04 22:14:07,759 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:07,971 - INFO - Executing sync query request_id=909a364f-e433-4446-8ec4-19994c09cea8
+2026-12-04 22:14:07,971 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:08,291 - INFO - Executing sync query request_id=72c8c894-7a77-4589-a483-9eb19c5b13e3
+2026-12-04 22:14:08,291 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:08,477 - INFO - Executing sync query request_id=a5b7fe3d-16b0-4077-a86f-a94931e04af6
+2026-12-04 22:14:08,478 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:08,868 - INFO - Executing sync query request_id=3f41e0fa-f7b3-4dba-902a-7272be454d22
+2026-12-04 22:14:08,869 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:09,081 - INFO - Executing sync query request_id=9c19c3de-99aa-4a43-bb14-42ffdd240b99
+2026-12-04 22:14:09,082 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:09,485 - INFO - Executing sync query request_id=1c2f3a9f-6df6-40fb-86d7-be27adfcbee4
+2026-12-04 22:14:09,486 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:09,686 - INFO - Executing sync query request_id=4b235fde-9c68-4e9c-9dc3-debbdff07956
+2026-12-04 22:14:09,686 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:10,018 - INFO - Executing sync query request_id=788c1071-80cf-487a-91be-4151029bfba9
+2026-12-04 22:14:10,018 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:10,201 - INFO - Executing sync query request_id=73558b64-f6a7-46ac-a86a-a6de88bb8c48
+2026-12-04 22:14:10,202 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:10,564 - INFO - Executing sync query request_id=1b428507-015c-4cc8-af92-d817d3dc24ca
+2026-12-04 22:14:10,564 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:10,753 - INFO - Executing sync query request_id=6cbd9549-e9b9-4a16-8932-3d6954678b6a
+2026-12-04 22:14:10,753 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:11,094 - INFO - Executing sync query request_id=bc067a2d-9b17-46ba-a164-2391bd3619e0
+2026-12-04 22:14:11,094 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:11,278 - INFO - Executing sync query request_id=e16c5efd-7127-4142-9e61-89fbe1ccab4e
+2026-12-04 22:14:11,278 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:11,669 - INFO - Executing sync query request_id=07c246d9-bdd9-4283-953f-a35db1c97153
+2026-12-04 22:14:11,670 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:11,763 - INFO - Executing sync query request_id=b05eeef8-a801-4b4d-ab3f-40f33c922caa
+2026-12-04 22:14:11,763 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:11,924 - INFO - Executing sync query request_id=49d73988-46ea-4682-ae43-0098b913ad71
+2026-12-04 22:14:11,924 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:12,279 - INFO - Executing sync query request_id=6336305d-adfc-4332-b1ce-f38ec5c10d3c
+2026-12-04 22:14:12,279 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:12,439 - INFO - Executing sync query request_id=b9ad8fac-af2c-4c8f-9cc3-e73f6de89e6c
+2026-12-04 22:14:12,439 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:12,779 - INFO - Executing sync query request_id=dc459f52-ef2c-48ad-83f4-0f5e627d2287
+2026-12-04 22:14:12,779 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:12,945 - INFO - Executing sync query request_id=d3b9eaaf-1192-4816-b3ba-288f72ae6d7c
+2026-12-04 22:14:12,945 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:13,354 - INFO - Executing sync query request_id=452a3553-e908-49a2-ae6f-c4cdb4cf50be
+2026-12-04 22:14:13,354 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:13,526 - INFO - Executing sync query request_id=c412299f-3d6b-435d-9f3a-9dc7caef0863
+2026-12-04 22:14:13,526 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:13,911 - INFO - Executing sync query request_id=bc035181-5ba7-4b16-86bd-d205ee14f0c8
+2026-12-04 22:14:13,912 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:14,105 - INFO - Executing sync query request_id=0d5783db-5864-42c0-a664-f2b32e8cd2e8
+2026-12-04 22:14:14,106 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:14,502 - INFO - Executing sync query request_id=5f039950-bd43-4800-b286-da70c3cfdf5b
+2026-12-04 22:14:14,502 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:14,637 - INFO - Executing sync query request_id=49f31532-d3cf-48c6-9f96-dacbc4a75bb2
+2026-12-04 22:14:14,637 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:15,129 - INFO - Executing sync query request_id=55ed975a-f601-4f6d-b63d-8e82460c5277
+2026-12-04 22:14:15,130 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:15,303 - INFO - Executing sync query request_id=ec77a8d4-99b5-43c8-bd7a-e08b680427be
+2026-12-04 22:14:15,303 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:15,670 - INFO - Executing sync query request_id=60ef06b0-39bd-4802-b99c-e3bc58c459f6
+2026-12-04 22:14:15,670 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:15,851 - INFO - Executing sync query request_id=3a5b9cb4-4c8b-43aa-8f89-590d9d26af55
+2026-12-04 22:14:15,851 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:16,186 - INFO - Executing sync query request_id=0ee3cafe-7863-4f76-a1ba-6938c368595f
+2026-12-04 22:14:16,186 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:16,372 - INFO - Executing sync query request_id=fcf510c1-4b2a-4eb1-8fb4-5619d5eaa027
+2026-12-04 22:14:16,372 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:16,765 - INFO - Executing sync query request_id=a36b7e0c-de28-4def-b1ac-87b13a8ddf08
+2026-12-04 22:14:16,765 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:16,930 - INFO - Executing sync query request_id=3bde0aa4-82c6-4895-99dc-0453a545aff1
+2026-12-04 22:14:16,930 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:17,330 - INFO - Executing sync query request_id=654908c5-1d86-4d69-bac7-610ce94ac69f
+2026-12-04 22:14:17,330 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:17,523 - INFO - Executing sync query request_id=ac3a88d0-01a3-40f9-9f69-491a8fe4bb41
+2026-12-04 22:14:17,523 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:17,849 - INFO - Executing sync query request_id=f90bb813-afdc-4b58-9d18-567b52df2450
+2026-12-04 22:14:17,849 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:17,988 - INFO - Executing sync query request_id=84eb90ae-d8b6-4489-b01f-69113c9b1951
+2026-12-04 22:14:17,989 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:18,316 - INFO - Executing sync query request_id=b62397c5-96fc-47a4-a4c1-b199ccd5b01c
+2026-12-04 22:14:18,317 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:18,536 - INFO - Executing sync query request_id=752fce63-5127-42ed-bf7c-d327ffa353da
+2026-12-04 22:14:18,536 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:18,917 - INFO - Executing sync query request_id=674d732e-87c9-4cad-ad8c-c82b567e99d6
+2026-12-04 22:14:18,918 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:19,081 - INFO - Executing sync query request_id=1bcc76b0-0e28-4fe2-8cf2-a1038da776e1
+2026-12-04 22:14:19,081 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:19,496 - INFO - Executing sync query request_id=7088095c-3e87-4640-afa2-6ba3c23f72e9
+2026-12-04 22:14:19,496 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:19,696 - INFO - Executing sync query request_id=254213ed-d0f9-4703-a228-91bc6fd3b8d7
+2026-12-04 22:14:19,697 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:20,100 - INFO - Executing sync query request_id=42c76cf9-26d7-4b52-8bed-c83ca8eedeae
+2026-12-04 22:14:20,100 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:20,257 - INFO - Executing sync query request_id=35e43bcb-44d8-43bf-8d98-de53dc954263
+2026-12-04 22:14:20,257 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:20,646 - INFO - Executing sync query request_id=fa854ac7-7d0d-4a1c-9326-916c76e1f38c
+2026-12-04 22:14:20,646 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:20,826 - INFO - Executing sync query request_id=3f413af5-585f-4e2d-b24f-d478d85e0f7e
+2026-12-04 22:14:20,826 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:21,160 - INFO - Executing sync query request_id=c5fd4084-2133-4d3c-b49b-f49098ec4702
+2026-12-04 22:14:21,160 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:21,314 - INFO - Executing sync query request_id=c0eef0da-b5bd-4022-a9cd-ca0d83105e70
+2026-12-04 22:14:21,314 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:21,639 - INFO - Executing sync query request_id=db482d46-ce4f-403a-97b0-1c4ca3e18a3b
+2026-12-04 22:14:21,639 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:21,852 - INFO - Executing sync query request_id=7744f8e2-dd8b-4d2a-b475-c46866778446
+2026-12-04 22:14:21,852 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:22,195 - INFO - Executing sync query request_id=b3829b5b-8e81-441a-8ffb-c7d58a301847
+2026-12-04 22:14:22,195 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:22,364 - INFO - Executing sync query request_id=141594a7-5cdc-4b1f-8905-61718d7ae45a
+2026-12-04 22:14:22,364 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:22,693 - INFO - Executing sync query request_id=c209cbd0-1a73-4c3b-9f9b-c896ebc1587a
+2026-12-04 22:14:22,693 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:22,881 - INFO - Executing sync query request_id=acdec5e4-1bf0-4421-b3cf-6a54dab848c9
+2026-12-04 22:14:22,882 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:23,289 - INFO - Executing sync query request_id=bc38929d-8e2c-483d-a13e-5242acdacb90
+2026-12-04 22:14:23,289 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:23,477 - INFO - Executing sync query request_id=d0a332d9-0dce-430e-a229-bdf2356146eb
+2026-12-04 22:14:23,477 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:23,922 - INFO - Executing sync query request_id=920f9d15-7b47-4451-85a1-f9144a9fe3f5
+2026-12-04 22:14:23,922 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:24,120 - INFO - Executing sync query request_id=46e0c8cb-a2e5-4184-a5e0-029fc151e4c1
+2026-12-04 22:14:24,120 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:24,581 - INFO - Executing sync query request_id=25213cbb-960c-4ea3-92ae-bd3f78944bd7
+2026-12-04 22:14:24,581 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:24,744 - INFO - Executing sync query request_id=3d0ebefa-2520-474a-81bc-00bd13222d48
+2026-12-04 22:14:24,744 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:25,151 - INFO - Executing sync query request_id=7af742d1-5af1-479a-9ffe-000b82a2292c
+2026-12-04 22:14:25,152 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:25,338 - INFO - Executing sync query request_id=cdfeaa85-4186-4334-b8af-b4ad8a71447e
+2026-12-04 22:14:25,338 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:25,746 - INFO - Executing sync query request_id=90ee4c40-83c4-473c-a428-eebdc2659957
+2026-12-04 22:14:25,747 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:26,178 - INFO - Executing sync query request_id=01af1499-dd50-47bc-b248-9dc721953fdb
+2026-12-04 22:14:26,178 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:26,611 - INFO - Executing sync query request_id=033bed0a-1cfe-4d76-aa99-b2e2b61bad51
+2026-12-04 22:14:26,611 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:26,766 - INFO - Executing sync query request_id=1bb9c0e3-1c32-46f4-98fa-54f13afd3550
+2026-12-04 22:14:26,766 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:27,110 - INFO - Executing sync query request_id=27188903-7c55-4c3a-8f42-f61a38172782
+2026-12-04 22:14:27,110 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:27,302 - INFO - Executing sync query request_id=15ac1654-8750-4687-b759-d3a547171d71
+2026-12-04 22:14:27,302 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:27,669 - INFO - Executing sync query request_id=c694fe27-e639-484b-aa3b-fa8bebe45efc
+2026-12-04 22:14:27,669 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:27,864 - INFO - Executing sync query request_id=e4f0ad5d-10b7-499e-8b2d-40c6e648d15f
+2026-12-04 22:14:27,865 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:28,268 - INFO - Executing sync query request_id=9f0676b3-3cbd-44f7-aa3b-322cb58fd3b9
+2026-12-04 22:14:28,268 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:28,460 - INFO - Executing sync query request_id=f27c4c47-9a50-4598-a58f-f2c283236e15
+2026-12-04 22:14:28,460 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:28,797 - INFO - Executing sync query request_id=726789f3-4d83-4e4c-aeff-a325b9cd2e12
+2026-12-04 22:14:28,797 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:28,987 - INFO - Executing sync query request_id=ecc1631b-4007-463b-8d38-5987213b6ce3
+2026-12-04 22:14:28,987 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:29,378 - INFO - Executing sync query request_id=9f041744-89f2-484b-9e05-6abafd792871
+2026-12-04 22:14:29,378 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:29,551 - INFO - Executing sync query request_id=9905bf9a-c877-4988-be2d-a7af0ca96fe1
+2026-12-04 22:14:29,552 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:29,986 - INFO - Executing sync query request_id=18e19217-6f8b-4d9e-851a-6db0fb8e82ed
+2026-12-04 22:14:29,987 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:30,181 - INFO - Executing sync query request_id=20922ae6-85ed-4c8f-bab5-e0fb193856e6
+2026-12-04 22:14:30,181 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:30,496 - INFO - Executing sync query request_id=1c6bcb8a-f0a9-477d-9639-615d1a8f07f7
+2026-12-04 22:14:30,496 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:30,691 - INFO - Executing sync query request_id=91aa9310-deb7-4603-9586-b28e57be7fa3
+2026-12-04 22:14:30,692 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:31,154 - INFO - Executing sync query request_id=c9dbb5e8-ee1e-4de1-8aeb-712615b66448
+2026-12-04 22:14:31,155 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:31,348 - INFO - Executing sync query request_id=e5e65c9a-5cee-490e-8303-e520f2ec89c0
+2026-12-04 22:14:31,348 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:31,748 - INFO - Executing sync query request_id=48a045e6-53e1-41d8-8370-21797dceac9a
+2026-12-04 22:14:31,748 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:31,936 - INFO - Executing sync query request_id=a057ba04-6214-4943-ba93-d0a365fcecc6
+2026-12-04 22:14:31,936 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:32,322 - INFO - Executing sync query request_id=9b7f7909-2254-4472-88c1-015a504d192b
+2026-12-04 22:14:32,323 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:32,500 - INFO - Executing sync query request_id=dd93191f-ff00-48c6-83ce-17590531989a
+2026-12-04 22:14:32,501 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:32,863 - INFO - Executing sync query request_id=168ce4da-327a-4001-a233-41fec9e86f84
+2026-12-04 22:14:32,863 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:33,022 - INFO - Executing sync query request_id=88792b26-8554-4997-8211-e3b3dc1b76c3
+2026-12-04 22:14:33,022 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:33,433 - INFO - Executing sync query request_id=f1f246b1-d181-4486-afe0-f42611a108e1
+2026-12-04 22:14:33,433 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:33,638 - INFO - Executing sync query request_id=b417f04b-71a6-4550-b0af-fdb0b4b9a24d
+2026-12-04 22:14:33,638 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:33,955 - INFO - Executing sync query request_id=81808482-b8f4-479f-a9c6-89deaa546131
+2026-12-04 22:14:33,956 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:34,156 - INFO - Executing sync query request_id=ab5a27e9-69dd-42d1-adb1-bf8dba7dc016
+2026-12-04 22:14:34,156 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:34,574 - INFO - Executing sync query request_id=cfb54327-5cbf-4d07-8a82-cf7eff9c09f3
+2026-12-04 22:14:34,575 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:34,747 - INFO - Executing sync query request_id=81695fb7-470b-4a8b-a987-41656ee569fd
+2026-12-04 22:14:34,748 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:35,119 - INFO - Executing sync query request_id=a7f4c93d-9ad6-4d04-967e-5b3883158e79
+2026-12-04 22:14:35,119 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:35,584 - INFO - Executing sync query request_id=2018daf6-eb99-4405-bbdd-3eb228fd9279
+2026-12-04 22:14:35,584 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:35,957 - INFO - Executing sync query request_id=4492a537-75ac-42c7-928f-bac7a08a9b69
+2026-12-04 22:14:35,957 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:36,449 - INFO - Executing sync query request_id=d12986c3-6044-4322-9f6e-1ab693337e87
+2026-12-04 22:14:36,449 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:36,935 - INFO - Executing sync query request_id=b0b013f8-6706-4f20-bea8-dd787b9ff748
+2026-12-04 22:14:36,935 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:37,325 - INFO - Executing sync query request_id=a5b9051d-1bb5-4a70-891d-d29fd817da4c
+2026-12-04 22:14:37,326 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:37,761 - INFO - Executing sync query request_id=726e7403-4324-4737-98f4-f82dcad59ae7
+2026-12-04 22:14:37,761 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:38,184 - INFO - Executing sync query request_id=da35d039-fba7-4ec1-9a89-8738b9ce2284
+2026-12-04 22:14:38,184 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:38,597 - INFO - Executing sync query request_id=22090ccd-169e-4d9c-b0b5-c19aa00a4160
+2026-12-04 22:14:38,597 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:39,077 - INFO - Executing sync query request_id=a373c3e9-2772-4d82-8287-4ad2adab8725
+2026-12-04 22:14:39,078 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:39,499 - INFO - Executing sync query request_id=32c54f67-4045-4ae2-b237-025e5df1db2d
+2026-12-04 22:14:39,499 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:39,943 - INFO - Executing sync query request_id=437582d3-ed61-4bb9-8865-b835da7e82df
+2026-12-04 22:14:39,944 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:40,387 - INFO - Executing sync query request_id=d6df8eba-4e6c-4a78-ad83-49645b83dd9b
+2026-12-04 22:14:40,387 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:40,835 - INFO - Executing sync query request_id=267a1404-2854-47d4-8000-2f23d98b5237
+2026-12-04 22:14:40,836 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:41,262 - INFO - Executing sync query request_id=b03305a8-890a-4097-8279-cedf016fa49b
+2026-12-04 22:14:41,263 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:41,722 - INFO - Executing sync query request_id=b58e9168-6366-4e95-a3a6-8ff139bf3f02
+2026-12-04 22:14:41,722 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:42,202 - INFO - Executing sync query request_id=7304587b-33b7-4bf4-a468-ad9888f7b13e
+2026-12-04 22:14:42,202 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:42,596 - INFO - Executing sync query request_id=bf93d19a-c9aa-4f22-97e2-d592568d26cb
+2026-12-04 22:14:42,597 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:43,034 - INFO - Executing sync query request_id=b38cc8b0-4440-4663-9b55-79dfe51dc974
+2026-12-04 22:14:43,034 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:43,519 - INFO - Executing sync query request_id=7ff3d4ee-fea7-4757-84c2-774ed0d07548
+2026-12-04 22:14:43,519 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:43,935 - INFO - Executing sync query request_id=f440451d-ad49-4965-8b61-908831d0eacc
+2026-12-04 22:14:43,936 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:44,327 - INFO - Executing sync query request_id=bd9449b0-f681-4eb2-91cb-803432417bde
+2026-12-04 22:14:44,327 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:44,420 - INFO -  Dimensiones actualizadas
+2026-12-04 22:14:44,420 - INFO -  Cargando tabla de hechos...
+2026-12-04 22:14:44,421 - INFO - Executing sync query request_id=8bd83e5d-1435-45a6-9fdf-f6a9656b3535
+2026-12-04 22:14:44,421 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:44,614 - INFO - Executing sync query request_id=4caaef47-82d2-44dc-8523-224679875ea0
+2026-12-04 22:14:44,615 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:44,800 - INFO - Executing sync query request_id=84dbc108-2057-46fd-84e1-d307daa72852
+2026-12-04 22:14:44,801 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:44,973 - INFO - Executing sync query request_id=4198d2cc-a48d-4eca-a2d6-fc4e92d29b02
+2026-12-04 22:14:44,974 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:45,145 - INFO - Executing sync query request_id=87c7e622-4e4f-4568-a850-5bd8551fe727
+2026-12-04 22:14:45,146 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:45,310 - INFO - Executing sync query request_id=76311845-8b73-4da8-98df-aa3d9efe1ca7
+2026-12-04 22:14:45,311 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:45,508 - INFO - Executing sync query request_id=4817dedd-dfe3-45d9-a189-56dea25f8059
+2026-12-04 22:14:45,508 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:46,002 - INFO - Executing sync query request_id=d845398d-2205-4667-b7a9-7f4405386dec
+2026-12-04 22:14:46,002 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:46,091 - INFO -  Cargados 76 registros en fact_deliveries
+2026-12-04 22:14:46,091 - INFO - Executing sync query request_id=13be9659-bb77-47e6-be45-e597544a481e
+2026-12-04 22:14:46,092 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:46,433 - INFO - Executing sync query request_id=86dd4e4f-d924-4d73-8134-3ce76da52b48
+2026-12-04 22:14:46,433 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:47,035 - INFO - Executing sync query request_id=c54e9d29-9062-4873-b903-720ad175ee97
+2026-12-04 22:14:47,035 - INFO - outbound HTTP call method=POST path=/queries/v1/query-request attempt=1
+2026-12-04 22:14:47,124 - INFO -  Totales diarios calculados
+2026-12-04 22:14:47,125 - INFO - Closing connection
+2026-12-04 22:14:47,126 - INFO - Sending logout: auto-detection found no running async queries
+2026-12-04 22:14:47,198 - INFO - Initiating session logout
+2026-12-04 22:14:47,198 - INFO - outbound HTTP call method=POST path=/session attempt=1
+2026-12-04 22:14:47,276 - INFO - Session logout completed successfully
+2026-12-04 22:14:47,276 - INFO - Logout completed successfully
+2026-12-04 22:14:47,276 - INFO - Connection closed successfully
+2026-12-04 22:14:47,277 - INFO -  Conexiones cerradas
+2026-12-04 22:14:47,277 - INFO -  ETL completado en 114.29 segundos
+2026-12-04 22:14:47,277 - INFO -  Métricas: {
+  "records_extracted": 76,
+  "records_transformed": 76,
+  "records_loaded": 76,
+  "errors": 0
+}
