@@ -28,11 +28,13 @@ ENV_PATH = BASE_DIR / 'credenciales.env'
 load_dotenv(ENV_PATH)
 
 # Configuración de logging
+LOG_PATH = BASE_DIR / 'etl_pipeline.log'
+
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s',
     handlers=[
-        logging.FileHandler('etl_pipeline.log'),
+        logging.FileHandler(LOG_PATH, encoding='utf-8'),
         logging.StreamHandler()
     ]
 )
