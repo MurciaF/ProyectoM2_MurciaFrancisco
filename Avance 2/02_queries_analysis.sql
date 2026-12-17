@@ -1,8 +1,6 @@
 -- =====================================================
 -- QUERY 1: Cantidad de Vehiculos
--- Tiempo de ejecución
 -- =====================================================
-EXPLAIN (ANALYZE, BUFFERS)
 SELECT 
     vehicle_type,
     COUNT(*) AS cantidad
@@ -12,10 +10,7 @@ ORDER BY cantidad DESC;
 
 -- =====================================================
 -- QUERY 2: Conductores con licencia próxima a vencer
--- Tiempo de ejecución
 -- =====================================================
-
-EXPLAIN (ANALYZE, BUFFERS)
 SELECT 
     first_name,
     last_name,
@@ -27,10 +22,7 @@ ORDER BY license_expiry;
 
 -- =====================================================
 -- QUERY 3: Total de viajes por estado
--- Tiempo de ejecución
 -- =====================================================
-
-EXPLAIN (ANALYZE, BUFFERS)
 SELECT 
     status,
     COUNT(*) as total_viajes
@@ -39,10 +31,7 @@ GROUP BY status;
 
 -- =====================================================
 -- QUERY 4: Total de entregas por ciudad destino en los últimos 2 meses
--- Tiempo de ejecución
 -- =====================================================
-
-EXPLAIN (ANALYZE, BUFFERS)
 SELECT 
     r.destination_city,
     COUNT(DISTINCT t.trip_id) as total_viajes,
@@ -58,10 +47,7 @@ ORDER BY total_entregas DESC;
 
 -- =====================================================
 -- QUERY 5: Conductores activos con cantidad de viajes completados
--- Tiempo de ejecución
 -- =====================================================
-
-EXPLAIN (ANALYZE, BUFFERS)
 SELECT 
     d.driver_id,
     d.first_name || ' ' || d.last_name as nombre_completo,
@@ -78,9 +64,7 @@ ORDER BY viajes_completados DESC;
 
 -- =====================================================
 -- QUERY 8: Análisis de entregas retrasadas por día de la semana
--- Tiempo de ejecución
 -- =====================================================
-EXPLAIN (ANALYZE, BUFFERS)
 SELECT 
     TO_CHAR(d.scheduled_datetime, 'Day') as dia_semana,
     EXTRACT(DOW FROM d.scheduled_datetime) as num_dia,
@@ -102,10 +86,7 @@ ORDER BY num_dia;
 
 -- =====================================================
 -- QUERY 9: Costo de mantenimiento por kilómetro recorrido
--- Tiempo de ejecución
 -- =====================================================
-
-EXPLAIN (ANALYZE, BUFFERS)
 WITH vehicle_metrics AS (
     SELECT
         v.vehicle_id,
@@ -157,10 +138,7 @@ ORDER BY costo_por_km DESC;
 
 -- =====================================================
 -- QUERY 10: Ranking de conductores por eficiencia
--- Tiempo de ejecución
 -- =====================================================
-
-EXPLAIN (ANALYZE, BUFFERS)
 WITH conductor_metricas AS (
     SELECT 
         d.driver_id,
