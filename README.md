@@ -77,21 +77,27 @@ La generación contempla el orden de inserción necesario para respetar las rela
 - `01_data_generation.py`: generación y carga de datos sintéticos.
 
 ---
+## 2. Pipeline ETL: PostgreSQL → Snowflake
 
-## 2. Infraestructura cloud: AWS
+Se desarrolló un pipeline en Python para extraer información de PostgreSQL, transformarla y cargarla en Snowflake.
 
-Se incorporaron servicios administrados de Amazon Web Services para ampliar la arquitectura operacional y contemplar almacenamiento, procesamiento y notificaciones en la nube.
+### Extracción
 
-### Servicios utilizados
+El proceso obtiene la información del último día disponible de entregas y consulta datos relacionados mediante uniones entre las tablas operacionales.
 
-| Servicio | Responsabilidad dentro de FleetLogix |
-|---|---|
-| **Amazon RDS (PostgreSQL)** | Alojar una instancia PostgreSQL administrada y recibir la base migrada desde el entorno local. |
-| **Amazon S3** | Almacenar datos y archivos históricos, procesados, backups y logs. |
-| **Amazon DynamoDB** | Almacenar información operativa de acceso directo. |
-| **AWS Lambda** | Ejecutar funciones de negocio bajo demanda. |
-| **Amazon SNS** | Publicar notificaciones relacionadas con desvíos de ruta. |
-| **AWS IAM** | Administrar roles y permisos de acceso a los recursos. |
+### Transformación
+
+Durante el procesamiento se calculan y derivan métricas operativas.
+
+Además, se aplican filtros para descartar tiempos inválidos y valores de peso fuera de los rangos definidos.
+
+### Carga
+
+La información transformada se carga en las dimensiones y en la tabla de hechos de Snowflake.
+
+**Archivo principal:**
+
+- `etl_pipeline.py`: implementación del pipeline ETL entre PostgreSQL y Snowflake.
 
 ---
 
@@ -122,27 +128,20 @@ El diseño incorpora atributos de vigencia para implementar historización de ca
 
 ---
 
-## 4. Pipeline ETL: PostgreSQL → Snowflake
+## 4. Infraestructura cloud: AWS
 
-Se desarrolló un pipeline en Python para extraer información de PostgreSQL, transformarla y cargarla en Snowflake.
+Se incorporaron servicios administrados de Amazon Web Services para ampliar la arquitectura operacional y contemplar almacenamiento, procesamiento y notificaciones en la nube.
 
-### Extracción
+### Servicios utilizados
 
-El proceso obtiene la información del último día disponible de entregas y consulta datos relacionados mediante uniones entre las tablas operacionales.
-
-### Transformación
-
-Durante el procesamiento se calculan y derivan métricas operativas.
-
-Además, se aplican filtros para descartar tiempos inválidos y valores de peso fuera de los rangos definidos.
-
-### Carga
-
-La información transformada se carga en las dimensiones y en la tabla de hechos de Snowflake.
-
-**Archivo principal:**
-
-- `etl_pipeline.py`: implementación del pipeline ETL entre PostgreSQL y Snowflake.
+| Servicio | Responsabilidad dentro de FleetLogix |
+|---|---|
+| **Amazon RDS (PostgreSQL)** | Alojar una instancia PostgreSQL administrada y recibir la base migrada desde el entorno local. |
+| **Amazon S3** | Almacenar datos y archivos históricos, procesados, backups y logs. |
+| **Amazon DynamoDB** | Almacenar información operativa de acceso directo. |
+| **AWS Lambda** | Ejecutar funciones de negocio bajo demanda. |
+| **Amazon SNS** | Publicar notificaciones relacionadas con desvíos de ruta. |
+| **AWS IAM** | Administrar roles y permisos de acceso a los recursos. |
 
 ---
 
